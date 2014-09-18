@@ -3,8 +3,13 @@ Programming
 ------
 - [PHP](/D-ZL/D_ZL/wiki/PHP)
  - [PHP手册](http://php.net/manual/zh/)
-- [HTML/CSS]()
-- [javascript/jQuery]()
+- [HTML/CSS]() | [HTML5]()
+- [javascript]() | [jQuery]()
+- [C#]()
+- [.net]()
+- [C++]()
+- [C]()
+
 
 操作系统
 ------
@@ -39,7 +44,7 @@ WEB
  - [TK域名](http://www.dot.tk/zh/index.html)
  - [ML域名](http://www.point.ml/)
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
-- [学习网站]()
+- [辅助网站]()
  - [Stack Overflow](http://stackoverflow.com/)
  - [codecademy](http://www.codecademy.com/zh/dashboard)
  - [开源中国社区](http://www.oschina.net/)
