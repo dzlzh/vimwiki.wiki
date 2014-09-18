@@ -9,7 +9,7 @@ Programming
 ------
 - [简单优雅的笔记工具](https://raysnote.com/)
 - [番茄土豆时间管理](https://pomotodo.com/)
-- [SVN](http://tortoisesvn.net/)
+- [TortoiseSVN](http://tortoisesvn.net/)
 - [HBuilder 飞一样的编码](http://dcloud.io/)
 
 网站
