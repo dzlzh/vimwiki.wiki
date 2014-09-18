@@ -6,6 +6,11 @@ Programming
 - [HTML/CSS]()
 - [javascript/jQuery]()
 
+操作系统
+------
+- [Linux]()
+ - [Linux时代](http://linux.chinaunix.net/)
+
 开发工具
 ------
 - [版本控制系统]()
@@ -21,10 +26,11 @@ Programming
  - [阿里云](http://www.aliyun.com/)
  - [百度开放云](http://developer.baidu.com/)
  - [Heroku Dev Center](https://devcenter.heroku.com)
+- [编辑器(IDE/Editor)]()
+ - [HBuilder 飞一样的编码](http://dcloud.io/)
 - [辅助工具]()
  - [简单优雅的笔记工具](https://raysnote.com/)
  - [番茄土豆时间管理](https://pomotodo.com/)
- - [HBuilder 飞一样的编码](http://dcloud.io/)
  - [Google访问方法](/D-ZL/D_ZL/wiki/Google访问方法)
 
 WEB
@@ -35,7 +41,6 @@ WEB
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
 - [学习网站]()
  - [Stack Overflow](http://stackoverflow.com/)
- - [Linux时代](http://linux.chinaunix.net/)
  - [codecademy](http://www.codecademy.com/zh/dashboard)
  - [开源中国社区](http://www.oschina.net/)
  - [免费资源部落](http://www.freehao123.com/)
