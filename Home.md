@@ -11,7 +11,7 @@ Programming
 - [番茄土豆时间管理](https://pomotodo.com/)
 - [TortoiseSVN](http://tortoisesvn.net/)
 - [HBuilder 飞一样的编码](http://dcloud.io/)
-
+- [Google访问方法](/D-ZL/D_ZL/wiki/Google访问方法)
 网站
 ------
 - [Stack Overflow](http://stackoverflow.com/)
@@ -40,3 +40,4 @@ Programming
 - [阿里云](http://www.aliyun.com/)
 - [百度开放云](http://developer.baidu.com/)
 - [Heroku Dev Center](https://devcenter.heroku.com)
+
