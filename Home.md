@@ -26,6 +26,8 @@ Programming
  - [tower简单，好用的团队协作工具](https://tower.im/)
  - [GitCafe](https://gitcafe.com/)
  - [代码托管-开源中国社区](https://git.oschina.net/)
+ - [GitLab](https://gitlab.com)
+ - [BitBucket](https://bitbucket.org/)
 - [云服务器](/D-ZL/D_ZL/wiki/云服务器)
  - [Sina App Engine](http://sae.sina.com.cn/)
  - [阿里云](http://www.aliyun.com/)
