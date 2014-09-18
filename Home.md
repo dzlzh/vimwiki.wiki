@@ -13,12 +13,12 @@ Programming
 
 操作系统
 ------
-- [Linux]()
+- [Linux](/D-ZL/D_ZL/wiki/Linux)
  - [Linux时代](http://linux.chinaunix.net/)
 
 开发工具
 ------
-- [版本控制系统]()
+- [版本控制系统](/D-ZL/D_ZL/wiki/版本控制系统)
  - [TortoiseSVN](http://tortoisesvn.net/)
  - [Github](https://github.com/)
 - [代码托管平台]()
