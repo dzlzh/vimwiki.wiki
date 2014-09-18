@@ -3,6 +3,7 @@ Programming
 ------
 - [PHP](/D-ZL/D_ZL/wiki/PHP)
 - [HTML/CSS]()
+- [javascript/jQuery]()
 
 辅助工具
 ------
