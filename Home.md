@@ -51,5 +51,6 @@ WEB
  - [codecademy](http://www.codecademy.com/zh/dashboard)
  - [开源中国社区](http://www.oschina.net/)
  - [免费资源部落](http://www.freehao123.com/)
+ - [闲耘™](http://hotoo.me/)
 
 
