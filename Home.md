@@ -1,7 +1,7 @@
 # 大梦几千秋丶今兮是何年.-Wiki
 Programming
 ------
-- [PHP]()
+- [PHP](D-ZL/D_ZL/wiki/PHP)
 - [HTML/CSS]()
 
 辅助工具
