@@ -1,1 +1,1 @@
--
+- [PHP手册](http://php.net/manual/zh/)
