@@ -2,6 +2,7 @@
 Programming
 ------
 - [PHP](/D-ZL/D_ZL/wiki/PHP)
+ - [PHP手册](http://php.net/manual/zh/)
 - [HTML/CSS]()
 - [javascript/jQuery]()
 
