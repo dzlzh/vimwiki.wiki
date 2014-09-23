@@ -56,6 +56,7 @@ WEB
  - [Stack Overflow](http://stackoverflow.com/)
  - [WooYun.org | 自由平等开放的漏洞报告平台](http://www.wooyun.org)
  - [codecademy](http://www.codecademy.com/zh/dashboard)
+ - [codefights](http://codefights.com)
  - [开源中国社区](http://www.oschina.net/)
  - [免费资源部落](http://www.freehao123.com/)
  - [闲耘™](http://hotoo.me/)
