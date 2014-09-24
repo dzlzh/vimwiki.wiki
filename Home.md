@@ -46,6 +46,8 @@ Programming
  - [WebStorm](http://www.jetbrains.com/webstorm/)
 - [辅助工具](/D-ZL/D_ZL/wiki/辅助工具)
  - [λ-VIEW](http://www.miaodeli.com/lambda/)
+ - [XMind](http://www.xmind.net/)
+ - [Mindpin思维导图](http://tu.mindpin.com/)
  - [简单优雅的笔记工具](https://raysnote.com/)
  - [番茄土豆时间管理](https://pomotodo.com/)
  - [Google访问方法](/D-ZL/D_ZL/wiki/Google访问方法)
