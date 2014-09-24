@@ -40,6 +40,7 @@ Programming
  - [Heroku Dev Center](https://devcenter.heroku.com)
  - [Amazon EC2](http://aws.amazon.com/cn/)
  - [Linode](https://www.linode.com/)
+ - [Azure](http://azure.microsoft.com/zh-cn/)
 - [编辑器(IDE/Editor)](/D-ZL/D_ZL/wiki/编辑器(IDE-Editor))
  - [HBuilder 飞一样的编码](http://dcloud.io/)
  - [WebStorm](http://www.jetbrains.com/webstorm/)
