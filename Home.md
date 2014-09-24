@@ -38,6 +38,8 @@ Programming
  - [阿里云](http://www.aliyun.com/)
  - [百度开放云](http://developer.baidu.com/)
  - [Heroku Dev Center](https://devcenter.heroku.com)
+ - [Amazon EC2](http://aws.amazon.com/cn/)
+ - [Linode](https://www.linode.com/)
 - [编辑器(IDE/Editor)](/D-ZL/D_ZL/wiki/编辑器(IDE-Editor))
  - [HBuilder 飞一样的编码](http://dcloud.io/)
  - [WebStorm](http://www.jetbrains.com/webstorm/)
