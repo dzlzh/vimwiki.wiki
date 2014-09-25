@@ -43,8 +43,8 @@ class A
 
 ```php
 <?php  
-require('A.php');  
-$a = new A();
+    require('A.php');  
+    $a = new A();
 ?>
 ```
 但是有一个问题就是，假如我们的index.php需要包含的不只是类A，而是需要很多类，这样子就必须写很多行require语句，有时候也会让人觉得不爽。
@@ -57,10 +57,10 @@ $a = new A();
 <?php  
 function __autoload($class)  
 {  
-$file = $class . '.php';  
-if (is_file($file)) {  
-require_once($file);  
-}  
+    $file = $class . '.php';  
+    if (is_file($file)) {  
+        require_once($file);  
+    }  
 }  
 ?>
 $a = new A();
@@ -77,10 +77,10 @@ bool spl_autoload_register ( [callback $autoload_function] )
 <?php  
 function loader($class)  
 {  
-$file = $class . '.php';  
-if (is_file($file)) {  
-require_once($file);  
-}  
+    $file = $class . '.php';  
+    if (is_file($file)) {  
+        require_once($file);  
+    }  
 }  
 ?>
 spl_autoload_register('loader');  
@@ -94,13 +94,13 @@ $a = new A();
 <?php  
 class Loader  
 {  
-public static function loadClass($class)  
-{  
-$file = $class . '.php';  
-if (is_file($file)) {  
-require_once($file);  
-}  
-}  
+    public static function loadClass($class)  
+    {  
+        $file = $class . '.php';  
+        if (is_file($file)) {  
+            require_once($file);  
+        }  
+    }  
 }  
 ?>
 spl_autoload_register(array('Loader', 'loadClass'));  
