@@ -34,6 +34,7 @@ Programming
  - [GitLab](https://gitlab.com)
  - [BitBucket](https://bitbucket.org/)
 - [云服务器](/D-ZL/D_ZL/wiki/云服务器)
+ - [腾讯云](http://www.qcloud.com/)
  - [Sina App Engine](http://sae.sina.com.cn/)
  - [阿里云](http://www.aliyun.com/)
  - [百度开放云](http://developer.baidu.com/)
