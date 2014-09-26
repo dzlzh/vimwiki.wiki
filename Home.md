@@ -42,7 +42,7 @@ Programming
  - [Linode](https://www.linode.com/)
  - [Azure](http://azure.microsoft.com/zh-cn/)
 - [编辑器(IDE/Editor)](/D-ZL/D_ZL/wiki/编辑器(IDE-Editor))
- - [Vim]()
+ - [Vim](http://www.vim.org/)
  - [HBuilder 飞一样的编码](http://dcloud.io/)
  - [WebStorm](http://www.jetbrains.com/webstorm/)
 - [辅助工具](/D-ZL/D_ZL/wiki/辅助工具)
