@@ -4,7 +4,7 @@ Programming
 - [PHP](/D-ZL/D_ZL/wiki/PHP)
  - [PHP手册](http://php.net/manual/zh/)
 - [HTML/CSS]() | [HTML5]()
-- [javascript]() | [jQuery]()
+- [javascript](/D-ZL/D_ZL/wiki/javascript) | [jQuery]()
 - [C#]()
 - [.net]()
 - [C++]()
