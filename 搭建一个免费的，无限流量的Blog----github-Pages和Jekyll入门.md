@@ -218,3 +218,7 @@ Jekyll使用Liquid模板语言，{{ page.title }}表示文章标题，{{ content
 如果绑定的是顶级域名，则DNS要新建一条A记录，指向204.232.175.78。如果绑定的是二级域名，则DNS要新建一条CNAME记录，指向username.github.com（请将username换成你的用户名）。此外，别忘了将_config.yml文件中的baseurl改成根目录"/"。
 
 至此，最简单的Blog就算搭建完成了。进一步的完善，请参考Jekyll创始人的示例库，以及其他用Jekyll搭建的blog。
+
+
+> [搭建一个免费的，无限流量的Blog    github Pages和Jekyll入门](http://www.ruanyifeng.com/blog/2012/08/blogging_with_jekyll.html)
+  [使用Github Pages建独立博客](http://justcoding.iteye.com/blog/1959737)
