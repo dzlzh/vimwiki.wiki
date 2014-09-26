@@ -223,3 +223,5 @@ Jekyll使用Liquid模板语言，{{ page.title }}表示文章标题，{{ content
 > [搭建一个免费的，无限流量的Blog    github Pages和Jekyll入门](http://www.ruanyifeng.com/blog/2012/08/blogging_with_jekyll.html)
   
 > [使用Github Pages建独立博客](http://justcoding.iteye.com/blog/1959737)
+
+> [如何搭建一个独立博客——简明Github Pages与Hexo教程](http://blog.sina.com.cn/s/blog_617ccc0c0101h84p.html)
