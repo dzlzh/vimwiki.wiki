@@ -76,4 +76,5 @@ WEB
  - [程序员工具箱](http://tool.php100.com/)
  - [在线工具](http://tool.oschina.net/)
  - [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html)
+ - [小众软件](http://www.appinn.com/)
 
