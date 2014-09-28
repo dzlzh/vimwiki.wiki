@@ -47,6 +47,7 @@ Programming
    - [Vim基本命令](/D-ZL/D_ZL/wiki/Vim基本命令)
  - [HBuilder 飞一样的编码](http://dcloud.io/)
  - [WebStorm](http://www.jetbrains.com/webstorm/)
+ - [Zen Coding – 超快地写网页代码](http://www.appinn.com/zen-coding/)
 - [辅助工具](/D-ZL/D_ZL/wiki/辅助工具)
  - [λ-VIEW](http://www.miaodeli.com/lambda/)
  - [XMind](http://www.xmind.net/)
@@ -57,6 +58,7 @@ Programming
  - [Google访问方法](/D-ZL/D_ZL/wiki/Google访问方法)
  - [获取最新Google可用IP方法(for hosts)](/D-ZL/D_ZL/wiki/获取最新Google可用IP方法(for hosts))
  - [Jekyll](http://jekyllcn.com/)
+ - [Everything](http://www.voidtools.com/)
 
 WEB
 ------
