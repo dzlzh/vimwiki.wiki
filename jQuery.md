@@ -1,0 +1,1 @@
+- [jQuery全屏滚动插件](https://github.com/alvarotrigo/fullPage.js)
