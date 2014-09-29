@@ -3,7 +3,7 @@ Programming
 ------
 - [PHP](/D-ZL/D_ZL/wiki/PHP)
  - [PHP手册](http://php.net/manual/zh/)
- - [PHP编码标准]（http://framework.zend.com/manual/1.12/zh/coding-standard.coding-style.html）
+ - [PHP编码标准](http://framework.zend.com/manual/1.12/zh/coding-standard.coding-style.html)
 - [HTML/CSS]() | [HTML5](/D-ZL/D_ZL/wiki/HTML5)
 - [javascript](/D-ZL/D_ZL/wiki/javascript) | [jQuery]()
 - [C#]()
