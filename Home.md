@@ -71,6 +71,7 @@ WEB
  - [PHPChina开源社区门户](http://www.phpchina.com/)
  - [SegmentFault](http://segmentfault.com/)
  - [Stack Overflow](http://stackoverflow.com/)
+ - [全国通用头像](https://en.gravatar.com/)
  - [WooYun.org | 自由平等开放的漏洞报告平台](http://www.wooyun.org)
  - [codecademy](http://www.codecademy.com/zh/dashboard)
  - [codefights](http://codefights.com)
