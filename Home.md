@@ -86,3 +86,4 @@ WEB
  - [小众软件](http://www.appinn.com/)
  - [SDK](http://www.sdk.cn/)
  - [黑客与极客](http://www.freebuf.com/)
+ - [旗舰VPN](http://www.qjvpn.net/)
