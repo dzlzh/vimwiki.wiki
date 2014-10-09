@@ -87,3 +87,4 @@ WEB
  - [SDK](http://www.sdk.cn/)
  - [黑客与极客](http://www.freebuf.com/)
  - [旗舰VPN](http://www.qjvpn.net/)
+ - [人人VPN](http://www.davpn.com/)
