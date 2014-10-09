@@ -79,6 +79,7 @@ WEB
  - [开源中国社区](http://www.oschina.net/)
  - [免费资源部落](http://www.freehao123.com/)
  - [闲耘™](http://hotoo.me/)
+ - [BeiYuu](http://beiyuu.com/)
  - [程序员工具箱](http://tool.php100.com/)
  - [在线工具](http://tool.oschina.net/)
  - [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html)
