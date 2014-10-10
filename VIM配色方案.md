@@ -1,0 +1,1 @@
+- [monokai.vim（黑）](/D-ZL/D_ZL/wiki/monokai.vim（黑）)
