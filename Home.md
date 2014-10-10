@@ -1,7 +1,7 @@
 # 大梦几千秋丶今兮是何年.Wiki
 Programming
 ------
-- [PHP](/D-ZL/D_ZL/wiki/PHP)
+- [PHP](/wiki/PHP)
  - [PHP手册](http://php.net/manual/zh/)
  - [PHP编码标准](http://framework.zend.com/manual/1.12/zh/coding-standard.coding-style.html)
 - [HTML/CSS]() | [HTML5](/D-ZL/D_ZL/wiki/HTML5)
