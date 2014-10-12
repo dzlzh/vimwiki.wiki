@@ -78,6 +78,7 @@ WEB
  - [DNSPod](https://www.dnspod.cn/)
 - [辅助网站](/D-ZL/D_ZL/wiki/辅助网站)
  - [OpenerVPN - 『开门』网络加速](http://www.openervpn.in/)
+ - [在线黑客攻击可视化地图](http://map.ipviking.com/)
  - [全国通用头像](https://en.gravatar.com/)
  - [codecademy](http://www.codecademy.com/zh/dashboard)
  - [codefights](http://codefights.com)
