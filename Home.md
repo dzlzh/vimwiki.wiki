@@ -72,6 +72,7 @@ WEB
  - [Stack Overflow](http://stackoverflow.com/)
  - [开源中国社区](http://www.oschina.net/)
  - [黑客与极客](http://www.freebuf.com/)
+ - [PHP](http://www.php100.com/)
 - [域名注册](/D-ZL/D_ZL/wiki/域名注册)
  - [TK域名](http://www.dot.tk/zh/index.html)
  - [ML域名](http://www.point.ml/)
