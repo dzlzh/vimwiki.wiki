@@ -62,6 +62,7 @@ Programming
  - [获取最新Google可用IP方法(for hosts)](/D-ZL/D_ZL/wiki/获取最新Google可用IP方法(for hosts))
  - [Jekyll](http://jekyllcn.com/)
  - [Everything](http://www.voidtools.com/)
+ - [f.lux](https://justgetflux.com/)
 
 WEB
 ------
