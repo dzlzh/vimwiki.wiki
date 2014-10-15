@@ -18,7 +18,6 @@ Programming
 操作系统
 ------
 - [Linux](/D-ZL/D_ZL/wiki/Linux)
- - [Linux时代](http://linux.chinaunix.net/)
 
 开发工具
 ------
@@ -50,7 +49,6 @@ Programming
    - [Vim基本命令](/D-ZL/D_ZL/wiki/Vim基本命令)
  - [HBuilder 飞一样的编码](http://dcloud.io/)
  - [WebStorm](http://www.jetbrains.com/webstorm/)
- - [Zen Coding – 超快地写网页代码](http://www.appinn.com/zen-coding/)
 
 WEB
 ------
@@ -60,34 +58,11 @@ WEB
  - [Stack Overflow](http://stackoverflow.com/)
  - [开源中国社区](http://www.oschina.net/)
  - [黑客与极客](http://www.freebuf.com/)
- - [PHP](http://www.php100.com/)
+ - [PHP100](http://www.php100.com/)
+ - [Linux时代](http://linux.chinaunix.net/)
 - [域名注册](/D-ZL/D_ZL/wiki/域名注册)
- - [TK域名](http://www.dot.tk/zh/index.html)
- - [ML域名](http://www.point.ml/)
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
  - [DNSPod](https://www.dnspod.cn/)
-- [辅助网站](/D-ZL/D_ZL/wiki/辅助网站)
- - [OpenerVPN - 『开门』网络加速](http://www.openervpn.in/)
- - [在线黑客攻击可视化地图](http://map.ipviking.com/)
- - [全国通用头像](https://en.gravatar.com/)
- - [codecademy](http://www.codecademy.com/zh/dashboard)
- - [codefights](http://codefights.com)
- - [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html)
- - [免费资源部落](http://www.freehao123.com/)
- - [程序员工具箱](http://tool.php100.com/)
- - [在线工具](http://tool.oschina.net/)
- - [小众软件](http://www.appinn.com/)
- - [λ-VIEW](http://www.miaodeli.com/lambda/)
- - [XMind](http://www.xmind.net/)
- - [思维简图](http://www.taguage.com/)
- - [Mindpin思维导图](http://tu.mindpin.com/)
- - [简单优雅的笔记工具](https://raysnote.com/)
- - [番茄土豆时间管理](https://pomotodo.com/)
- - [Google访问方法](/D-ZL/D_ZL/wiki/Google访问方法)
- - [获取最新Google可用IP方法(for hosts)](/D-ZL/D_ZL/wiki/获取最新Google可用IP方法(for hosts))
- - [Jekyll](http://jekyllcn.com/)
- - [Everything](http://www.voidtools.com/)
- - [f.lux](https://justgetflux.com/)
 - [VPN](/D-ZL/D_ZL/wiki/VPN)
  - [旗舰VPN](http://www.qjvpn.net/)
  - [人人VPN](http://www.davpn.com/)
@@ -98,3 +73,28 @@ WEB
 安全
 ------
 - [WooYun.org | 自由平等开放的漏洞报告平台](http://www.wooyun.org)
+
+其它
+------
+
+- [OpenerVPN - 『开门』网络加速](http://www.openervpn.in/)
+- [在线黑客攻击可视化地图](http://map.ipviking.com/)
+- [全国通用头像](https://en.gravatar.com/)
+- [codecademy](http://www.codecademy.com/zh/dashboard)
+- [codefights](http://codefights.com)
+- [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html)
+- [免费资源部落](http://www.freehao123.com/)
+- [程序员工具箱](http://tool.php100.com/)
+- [在线工具](http://tool.oschina.net/)
+- [小众软件](http://www.appinn.com/)
+- [λ-VIEW](http://www.miaodeli.com/lambda/)
+- [XMind](http://www.xmind.net/)
+- [思维简图](http://www.taguage.com/)
+- [Mindpin思维导图](http://tu.mindpin.com/)
+- [简单优雅的笔记工具](https://raysnote.com/)
+- [番茄土豆时间管理](https://pomotodo.com/)
+- [Google访问方法](/D-ZL/D_ZL/wiki/Google访问方法)
+- [获取最新Google可用IP方法(for hosts)](/D-ZL/D_ZL/wiki/获取最新Google可用IP方法(for hosts))
+- [Jekyll](http://jekyllcn.com/)
+- [Everything](http://www.voidtools.com/)
+- [f.lux](https://justgetflux.com/)
