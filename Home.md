@@ -47,9 +47,6 @@ Programming
 - [编辑器(IDE/Editor)](/D-ZL/D_ZL/wiki/编辑器(IDE-Editor))
  - [Vim](http://www.vim.org/)
    - [Vim基本命令](/D-ZL/D_ZL/wiki/Vim基本命令)
- - [HBuilder 飞一样的编码](http://dcloud.io/)
- - [WebStorm](http://www.jetbrains.com/webstorm/)
-
 WEB
 ------
 - [社区论坛]()
