@@ -39,6 +39,7 @@ Programming
  - [Sina App Engine](http://sae.sina.com.cn/)
  - [阿里云](http://www.aliyun.com/)
  - [百度开放云](http://developer.baidu.com/)
+ - [MoPaaS](http://www.mopaas.com/)
  - [Heroku Dev Center](https://devcenter.heroku.com)
  - [Amazon EC2](http://aws.amazon.com/cn/)
  - [Linode](https://www.linode.com/)
