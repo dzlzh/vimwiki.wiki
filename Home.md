@@ -47,6 +47,7 @@ Programming
 - [编辑器(IDE/Editor)](/D-ZL/D_ZL/wiki/编辑器(IDE-Editor))
  - [Vim](http://www.vim.org/)
    - [Vim基本命令](/D-ZL/D_ZL/wiki/Vim基本命令)
+ - [Emacs](http://elpa.gnu.org/)
 
 WEB
 ------
