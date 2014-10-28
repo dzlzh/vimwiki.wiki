@@ -7,10 +7,8 @@ Programming
 - [HTML]() | [HTML5](/D-ZL/D_ZL/wiki/HTML5)
 - [CSS]() | [CSS3]()
 - [javascript](/D-ZL/D_ZL/wiki/javascript) | [jQuery]()
-- [C#]()
-- [.net]()
-- [C++]()
-- [C]()
+- [C#]() | [.net]()
+- [C++]() | [C]()
 
 数据库
 ------
@@ -66,6 +64,7 @@ WEB
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
  - [DNSPod](https://www.dnspod.cn/)
 - [VPN](/D-ZL/D_ZL/wiki/VPN)
+ - [VPNGate](http://vpngate.arucr.com/)
  - [旗舰VPN](http://www.qjvpn.net/)
  - [人人VPN](http://www.davpn.com/)
 - [Blog]()
