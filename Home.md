@@ -64,6 +64,7 @@ WEB
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
  - [DNSPod](https://www.dnspod.cn/)
 - [VPN](/D-ZL/D_ZL/wiki/VPN)
+ - [SOFTETHER VPN](https://www.softether.org/)
  - [旗舰VPN](http://www.qjvpn.net/)
  - [人人VPN](http://www.davpn.com/)
 - [Blog]()
