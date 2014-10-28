@@ -80,7 +80,7 @@ WEB
 
 其它
 ------
-
+- [ASCII Generator](http://www.network-science.de/ascii/)
 - [OpenerVPN - 『开门』网络加速](http://www.openervpn.in/)
 - [在线黑客攻击可视化地图](http://map.ipviking.com/)
 - [全国通用头像](https://en.gravatar.com/)
