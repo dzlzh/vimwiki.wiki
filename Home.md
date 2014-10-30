@@ -60,6 +60,7 @@ WEB
  - [黑客与极客](http://www.freebuf.com/)
  - [PHP100](http://www.php100.com/)
  - [Linux时代](http://linux.chinaunix.net/)
+ - [Koding | Say goodbye to your localhost and code in the cloud.](https://koding.com/)
 - [域名注册](/D-ZL/D_ZL/wiki/域名注册)
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
  - [DNSPod](https://www.dnspod.cn/)
