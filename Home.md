@@ -75,6 +75,7 @@ WEB
 - [Blog]()
  - [闲耘™](http://hotoo.me/)
  - [BeiYuu](http://beiyuu.com/)
+ - [#YJK](http://yangjinkun.cn/)
 - [暗网]()
  - [Tor](https://www.torproject.org/)
  - [The Hidden Wiki](http://zqktlwi4fecvo6ri.onion/wiki/index.php/Main_Page)
