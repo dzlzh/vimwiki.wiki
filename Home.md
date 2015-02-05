@@ -69,6 +69,7 @@ WEB
  - [Linux时代](http://linux.chinaunix.net/)
 - [域名注册](/D-ZL/D_ZL/wiki/域名注册)
  - [Freenom *.TK* *.CF* *.GA* *.ML*](http://www.freenom.com/)
+ - [.Tk](http://www.dot.tk/zh/index.html)
  - [DNSPod](https://www.dnspod.cn/)
 - [VPN](/D-ZL/D_ZL/wiki/VPN)
  - [SOFTETHER VPN](https://www.softether.org/)
