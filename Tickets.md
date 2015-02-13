@@ -17,3 +17,6 @@
  - 228d23373b17c6b337251c22b7e
 
  - 2457d1d97917cd627a34a6a0fb4
+
+[幻影加速](https://huany.in/)
+ - HUBCODERiMzA2ODBhNjkxZDE1NzE4N2
