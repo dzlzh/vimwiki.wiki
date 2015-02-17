@@ -20,3 +20,6 @@
 
 [幻影加速](https://huany.in/)
  - HUBCODERiMzA2ODBhNjkxZDE1NzE4N2
+
+[黑洞咖啡馆](https://heidong.in)
+ - 56a00628f153e80e9efce8d2ddc24328
