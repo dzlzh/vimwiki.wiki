@@ -1,5 +1,5 @@
-> [programming](/D-ZL/D_ZL/wiki#programming)  
-> [database](/D-ZL/D_ZL/wiki#database)  
+> [Programming](/D-ZL/D_ZL/wiki#programming)  
+> [Database](/D-ZL/D_ZL/wiki#database)  
 > [System](/D-ZL/D_ZL/wiki#System)  
 > [Develop](/D-ZL/D_ZL/wiki#Develop)  
 > [WEB](/D-ZL/D_ZL/wiki#WEB)  
