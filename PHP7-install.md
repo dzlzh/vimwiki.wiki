@@ -1,4 +1,10 @@
 ```sh
+gcc
+automake
+autoconf
+libtool
+make
+
 libxml2-dev
 libbz2-dev
 openssl
