@@ -1,4 +1,15 @@
 ```sh
+libxml2-dev
+libbz2-dev
+openssl
+libcurl4-openssl-dev
+pkg-config
+libjpeg-dev
+libpng-dev
+libfreetype6-dev
+libmcrypt-dev
+
+
 ./configure --prefix=/usr/local/php \
 --with-config-file-path=/usr/local/php/etc \
 --with-mysqli \
