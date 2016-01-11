@@ -47,4 +47,7 @@ libmcrypt-dev
 # 如果没有错误
 make
 make install
+
+
+yum install libxml2 libxml2-devel curl curl-devel libjpeg libjpeg-devel libpng libpng-devel libmcrypt libmcrypt-deel libtool-ltdl-devel
 ```
