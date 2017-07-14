@@ -23,3 +23,4 @@ cmder_prompt = string.gsub(cmder_prompt, "{time}", time)
 
 Startup -> command line
 `%windir%\system32\bash.exe ~ -cur_console:p:n`
+`%windir%\system32\bash.exe ~ -cur_console:p:n & tmux new -s work`
