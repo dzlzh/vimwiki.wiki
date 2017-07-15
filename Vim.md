@@ -5,8 +5,7 @@ sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
     python3-dev ruby-dev lua5.1 lua5.1-dev libperl-dev git
 ```
 ```
-./configure  --with-compiledby="TaoBeier" \
-    --with-features=huge \
+./configure --with-features=huge \
     --enable-pythoninterp=yes \
     --with-python-config-dir=/usr/lib/python2.7/config-x86_64-linux-gnu \
     --enable-cscope \
