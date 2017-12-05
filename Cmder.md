@@ -22,6 +22,9 @@ cmder_prompt = string.gsub(cmder_prompt, "{time}", time)
 解决 Linux Bash on Win10 (WSL) 在 cmder 下使用方向键失灵问题解决
 
 Startup -> command line
+
 `%windir%\system32\bash.exe ~ -cur_console:p:n`
+
 `%windir%\system32\bash.exe ~ -cur_console:p:n & tmux new -s work`
+
 `%windir%\system32\bash.exe ~ -cur_console:p:n & tmux -2 new -s work`
