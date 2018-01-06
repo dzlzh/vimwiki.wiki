@@ -10,4 +10,4 @@ PaaS 提供软件部署平台（runtime），抽象掉了硬件和操作系统�
 
 SaaS 是软件的开发、管理、部署都交给第三方，不需要关心技术问题，可以拿来即用。
 
-[IaaS，PaaS，SaaS 的区别](http://www.ruanyifeng.com/blog/2017/07/iaas-paas-saas.html)
+[阮一峰的网络日志 - IaaS，PaaS，SaaS 的区别](http://www.ruanyifeng.com/blog/2017/07/iaas-paas-saas.html)
